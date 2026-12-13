@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  terraform:
+    uses: Yousefa7medmaher/reusable-workflows/.github/workflows/terraform-ci.yml@main
+
+  security:
+    uses: Yousefa7medmaher/reusable-workflows/.github/workflows/security-scan.yml@main
