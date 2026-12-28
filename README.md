@@ -1,12 +1,12 @@
-# AWS 2-Tier Infrastructure using Terraform
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="AWS 2-tier infrastructure. A public web tier and a private application tier on AWS, built from small reusable Terraform modules."/></p>
 
-## Overview
+## <img src="./.github/assets/icon-overview.svg" width="30" align="top" alt=""/> Overview
 
 This project builds a scalable AWS infrastructure using Terraform with a clear separation of modules and environments. The architecture follows a 2-tier design with a public layer for web servers and a private layer for application infrastructure.
 
 The infrastructure is designed to be reusable, modular, and follows production-inspired patterns while maintaining simplicity for learning and development purposes.
 
-## Architecture
+## <img src="./.github/assets/icon-architecture.svg" width="30" align="top" alt=""/> Architecture
 
 The 2-tier infrastructure consists of:
 
@@ -26,7 +26,7 @@ The 2-tier infrastructure consists of:
 - EC2 instances can communicate with private subnet resources
 - Private subnet resources use the NAT Gateway for outbound internet access
 
-## Project Structure
+## <img src="./.github/assets/icon-structure.svg" width="30" align="top" alt=""/> Project Structure
 
 ```
 aws-infrastructure-terraform/
@@ -48,7 +48,7 @@ aws-infrastructure-terraform/
         └── backend.tf           # Remote state backend configuration
 ```
 
-## Modules Overview
+## <img src="./.github/assets/icon-services.svg" width="30" align="top" alt=""/> Modules Overview
 
 ### VPC Module (`modules/network/vpc`)
 
@@ -162,7 +162,7 @@ aws-infrastructure-terraform/
 |---|---|
 | `sg_id` | The ID of the created security group |
 
-## Environments
+## <img src="./.github/assets/icon-config.svg" width="30" align="top" alt=""/> Environments
 
 ### Development Environment (`environments/dev`)
 
@@ -182,7 +182,7 @@ aws-infrastructure-terraform/
 - Development and staging environments
 - Learning and experimentation with AWS infrastructure
 
-## How to Use
+## <img src="./.github/assets/icon-usage.svg" width="30" align="top" alt=""/> How to Use
 
 ### Prerequisites
 
@@ -259,7 +259,7 @@ Key outputs include:
 - **VPC ID:** Identifier for your Virtual Private Cloud
 - **Public IP:** EC2 instance public IP address for access
 
-## Accessing the Application
+## <img src="./.github/assets/icon-usage.svg" width="30" align="top" alt=""/> Accessing the Application
 
 After deployment completes:
 
@@ -302,7 +302,7 @@ Where:
 - `/path/to/your/key.pem` — Path to your EC2 Key Pair
 - `<EC2-PUBLIC-IP>` — Public IP address from step 1
 
-## Key Concepts Covered
+## <img src="./.github/assets/icon-features.svg" width="30" align="top" alt=""/> Key Concepts Covered
 
 This project demonstrates the following infrastructure and cloud concepts:
 
@@ -331,7 +331,7 @@ This project demonstrates the following infrastructure and cloud concepts:
 - Security — Network isolation and access control
 - Scalability — Modular design for growth
 
-## Destroying Infrastructure
+## <img src="./.github/assets/icon-warning.svg" width="30" align="top" alt=""/> Destroying Infrastructure
 
 When finished with testing or development, remove all AWS resources to avoid charges:
 
@@ -344,7 +344,7 @@ When prompted, type `yes` to confirm destruction.
 
 > **Warning:** This will delete all infrastructure created by Terraform. Ensure this is intentional before confirming.
 
-## Future Improvements
+## <img src="./.github/assets/icon-roadmap.svg" width="30" align="top" alt=""/> Future Improvements
 
 The following enhancements are recommended for production-ready infrastructure:
 
@@ -388,7 +388,7 @@ The following enhancements are recommended for production-ready infrastructure:
 - Terraform Apply in CI — Automated deployment on merge
 - Plan Review Process — Team approval workflows
 
-## Troubleshooting
+## <img src="./.github/assets/icon-warning.svg" width="30" align="top" alt=""/> Troubleshooting
 
 ### Common Issues and Solutions
 
@@ -424,6 +424,6 @@ For additional troubleshooting, check:
 - EC2 instance system logs in AWS console
 - Terraform state file for resource configuration
 
-## Author
+## <img src="./.github/assets/icon-people.svg" width="30" align="top" alt=""/> Author
 
 This project was created as part of a DevOps and Cloud Infrastructure learning journey to demonstrate infrastructure as code practices and AWS networking fundamentals.
